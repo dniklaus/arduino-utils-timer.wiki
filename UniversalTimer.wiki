@@ -1,0 +1,27 @@
+#summary One-sentence summary of this page.
+
+= Introduction =
+
+== Intended use ==
+  * non-busy wait for time spans in a range of 10 to hundreds of milliseconds, such as:
+    * debouncing push-button and switch signals
+    * blink some LEDs
+    * schedule some sequences where time accuracy is not crucial
+
+== Features ==
+  * configurable to be either
+    * recurring (timer automatically restarts after the interval) or
+    * non-recurring (timer stops after timeout period is over)
+  * timer interval/timeout time configurable (*[ms*])
+  * automatically attaches to TimerContext's linked list of Timer objects. As long as the TimerContext::handleTick() will be called (use global function scheduleTimers() to do so), this will periodically update the timers' state and thus perform the timers' expire evaluation
+  * based on millis() function (number of milliseconds since the Arduino board began running the current program), handles unsigned long int overflows correctly (occurring around every 50 hours)
+
+= Details =
+
+Add your content here.  Format your content with:
+  * Text in *bold* or _italic_
+  * Headings, paragraphs, and lists
+  * Automatic links to other wiki pages
+
+
+<g:plusone size="medium"></g:plusone>

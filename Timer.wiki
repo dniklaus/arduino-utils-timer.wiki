@@ -18,7 +18,7 @@
   * implements Arduino yield() function in order to keep the timers' scheduling ongoing even while applications and drivers use the Arduino delay() function
 
 = Architecture =
-[]http://code.google.com/p/arduino-utils-timer/pictures/arch.png
+[arch]http://code.google.com/p/wiki/arduino-utils-timer/w/pictures/arch.png
 
 = Integration =
 (shown on the basis of a simple application toggling the Arduino board's built-in LED)  

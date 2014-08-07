@@ -6,10 +6,10 @@ This page is about the intended use, the features of this library and how to int
 
 ## Intended use
 * encapsulate recurring and non-recurring timed actions with a non-busy wait approach for time spans in a range of one to thousands of milliseconds, such as:
-* polling keypad entries
-* debouncing push-button and switch signals
-* blink some LEDs
-* schedule some sequences where time accuracy is not crucial
+  * polling keypad entries
+  * debouncing push-button and switch signals
+  * blink some LEDs
+  * schedule some sequences where time accuracy is not crucial
 
 ## Features
 * configurable to be either

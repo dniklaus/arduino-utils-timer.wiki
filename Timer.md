@@ -21,7 +21,7 @@ This page is about the intended use, the features of this library and how to int
 * implements Arduino yield() function in order to keep the timers' scheduling ongoing even while applications and drivers use the Arduino delay() function
 
 # Architecture
-![](![](https://github.com/dniklaus/arduino-utils-timer/wiki/pictures/arch.png))
+![](https://github.com/dniklaus/arduino-utils-timer/wiki/pictures/arch.png)
 
 # Integration
 (shown on the basis of a simple application toggling the Arduino board's built-in LED)  

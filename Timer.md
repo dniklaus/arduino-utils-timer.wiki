@@ -42,7 +42,7 @@ This is the callout adapter interface for the timer. Client programs shall creat
 
 ## TimerContext
 * is a sigleton
-* holds the first Timer object of the single linked lists (if there is any)
+* holds the first Timer object of the single linked list (if there is any)
 * allows to attach and detach Timer objects to and from the linked list
 * sends tick events to all Timer objects attached to the linked list
 

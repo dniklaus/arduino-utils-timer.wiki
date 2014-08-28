@@ -23,6 +23,32 @@ This page is about the intended use, the features of this library and how to int
 # Architecture
 ![](https://github.com/dniklaus/arduino-utils-timer/wiki/pictures/arch.png)
 
+## Timer
+This is the API class and encapsulates the main functionality.
+* collaborations (holds references to):
+  * the callout adapter (if any is attached)
+  * the next timer object in the single linked list (if there is at least one more)
+* responsabilities:
+  * caches the current time on each tick or poll request
+  * knows:
+    * the timer interval
+    * whether the timer has expired
+    * the mode of operation (recurring or non-recurring)
+    * the trigger time (the moment when the interval time expired)
+  * allows to start and stop (cancel) the time interval
+
+## TimerAdapter
+This is the callout adapter interface for the timer. Client programs shall create an implementation of this and attach this to the timer object.
+
+## TimerContext
+* is a sigleton
+* holds the first Timer object of the single linked lists (if there is any)
+* allows to attach and detach Timer objects to and from the linked list
+* sends tick events to all Timer objects attached to the linked list
+
+## UptimeInfo
+Encapsulates the Arduino specific millis() function. For other platforms other implementations could easily be provided.
+
 # Integration
 (shown on the basis of a simple application toggling the Arduino board's built-in LED)  
 * Include

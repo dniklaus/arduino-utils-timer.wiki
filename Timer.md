@@ -53,36 +53,46 @@ Encapsulates the Arduino specific millis() function. For other platforms other i
 (shown on the basis of a simple application toggling the Arduino board's built-in LED)  
 * Include
 
-        #include "Timer.h"
+  ```C++
+  #include "Timer.h"
+  ```
 
 * Timer interval constant definition
 
-        const unsigned int BLINK_TIME_MILLIS = 200;
+  ```C++
+  const unsigned int BLINK_TIME_MILLIS = 200;
+  ```
 
 * specific TimerAdapter implementation, periodically toggling the built-in LED
 
-        class BlinkTimerAdapter : public TimerAdapter
-        {
-        public:
-          void timeExpired()
-          {
-            digitalWrite(LED_BUILTIN, !digitalRead(LED_BUILTIN));
-          }
-        };
+  ```C++
+  class BlinkTimerAdapter : public TimerAdapter
+  {
+    public:
+    void timeExpired()
+    {
+      digitalWrite(LED_BUILTIN, !digitalRead(LED_BUILTIN));
+    }
+  };
+  ```
 
 * Setup: set LED pin to output; create recurring Timer, inject specific TimerAdapter
 
-        //The setup function is called once at startup of the sketch
-        void setup()
-        {
-          pinMode(LED_BUILTIN, OUTPUT);
-          new Timer(new BlinkTimerAdapter(), Timer::IS_RECURRING, BLINK_TIME_MILLIS);
-        }
+  ```C++
+  //The setup function is called once at startup of the sketch
+  void setup()
+  {
+    pinMode(LED_BUILTIN, OUTPUT);
+    new Timer(new BlinkTimerAdapter(), Timer::IS_RECURRING, BLINK_TIME_MILLIS);
+  }
+  ```
 
 * Loop: call yield(), the Arduino scheduler function
 
-        // The loop function is called in an endless loop
-        void loop()
-        {
-          yield();
-        }
+  ```C++
+  // The loop function is called in an endless loop
+  void loop()
+  {
+    yield();
+  }
+  ```

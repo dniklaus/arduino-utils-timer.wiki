@@ -50,7 +50,7 @@ This is the callout adapter interface for the timer. Client programs shall creat
 Encapsulates the Arduino specific millis() function. For other platforms other implementations could easily be provided.
 
 # Integration
-(shown on the basis of a simple [application toggling the Arduino board's built-in LED](https://github.com/dniklaus/arduino-blink/tree/example))  
+(shown on the basis of a simple [application toggling the Arduino board's built-in LED](https://github.com/ERNICommunity/arduino-blink/tree/example))  
 * Include
 
   ```C++

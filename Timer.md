@@ -93,6 +93,6 @@ Encapsulates the Arduino specific millis() function. For other platforms other i
   // The loop function is called in an endless loop
   void loop()
   {
-    yield();
+    scheduleTimers();
   }
   ```

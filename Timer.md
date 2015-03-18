@@ -60,7 +60,7 @@ Encapsulates the Arduino specific millis() function. For other platforms other i
 * Timer interval constant definition
 
   ```C++
-  const unsigned int BLINK_TIME_MILLIS = 200;
+  const unsigned long BLINK_TIME_MILLIS = 200;
   ```
 
 * specific TimerAdapter implementation, periodically toggling the built-in LED

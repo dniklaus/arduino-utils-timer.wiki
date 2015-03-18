@@ -28,7 +28,7 @@ This is the API class and encapsulates the main functionality.
 * collaborations (holds references to):
   * the callout adapter (if any is attached)
   * the next timer object in the single linked list (if there is at least one more)
-* responsabilities:
+* responsibilities:
   * caches the current time on each tick or poll request
   * knows:
     * the timer interval

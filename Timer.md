@@ -87,7 +87,7 @@ Encapsulates the Arduino specific millis() function. For other platforms other i
   }
   ```
 
-* Loop: call yield(), the Arduino scheduler function
+* Loop: call scheduleTimers() function
 
   ```C++
   // The loop function is called in an endless loop
